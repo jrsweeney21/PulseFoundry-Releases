@@ -1,0 +1,7 @@
+PulseFoundry Studio 1.6 iPad Web Beta
+Open the HTTPS website in Safari, tap Share, then Add to Home Screen (Open as Web App if offered). Tap a piano key or Preview to activate audio.
+- Core editor comes from the Studio 1.6 desktop beta, adapted for touch: 37 on-screen piano keys, waveform/chop/loop, presets, touch pad, sessions, WAV exports, context help, original Prism Drive icon. Save exported files manually through the on-screen Files ready to save panel.
+- Camera is optional, requires browser permission and internet to download the pinned hand tracking runtime/model. Video processing is local; no recording is uploaded by Studio. Actual iPad camera/mic/MIDI and audio latency require a real-device test. Use Drag pad if hand tracking fails.
+- Memory limits are reduced on iPad. Start with a short WAV (up to ~2.9 min stereo 48 kHz decoded audio cap). Back up recordings and sessions before closing; pending exports are session-only. No native VST2, separate collaboration or Python-based stem separation.
+- App shell is cached for offline launch after successful first online load; optional camera assets need internet. Safari may evict storage. This is not an App Store or TestFlight app.
+- MediaPipe Tasks Vision 0.10.14 (Apache-2.0, https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.14) is loaded only when using hand tracking. The hand landmark model is fetched from the official MediaPipe model endpoint and SHA-256 verified. No third-party audio is included.
